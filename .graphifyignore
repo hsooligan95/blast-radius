@@ -1,0 +1,64 @@
+# Dependencies and virtual environments
+.venv/
+venv/
+node_modules/
+
+# Build, runtime, and lint caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.runtime/
+.agents/
+.codex/
+__pycache__/
+*.pyc
+
+# Runtime data - databases, uploads, logs
+instance/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+nohup.out
+
+# Generated output (prevents graphify recursive indexing)
+graphify-out/
+dist/
+build/
+.next/
+coverage/
+htmlcov/
+
+# Lockfiles and minified bundles (generated, not source)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+*.min.js
+*.min.css
+
+# Binary and media blobs (not source)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.ico
+*.mp3
+*.mp4
+*.wav
+*.mov
+*.woff
+*.woff2
+*.ttf
+*.eot
+*.zip
+*.tar
+*.gz
+
+# Configuration and hidden system files (no executable code)
+.github/
+.git/
+.env
+.env.*
+.python-version
+.scratch/
